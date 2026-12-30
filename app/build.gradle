@@ -1,0 +1,16 @@
+plugins { id "com.android.application" }
+android {
+    namespace "cl.gab.volumenparejo"
+    compileSdk 36
+    defaultConfig {
+        applicationId "cl.gab.volumenparejo"
+        minSdk 28
+        targetSdk 34
+        versionCode 3
+        versionName "0.3"
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
