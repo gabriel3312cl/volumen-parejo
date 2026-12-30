@@ -39,3 +39,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - Android considera obsoleto aplicar efectos a la salida general. Muchos equipos lo aceptan, pero algunos pueden ignorarlo.
 - Los niveles del compresor son fijos.
 - No tiene pruebas automáticas.
+
+## Licencia
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE): permisos equivalentes a los de MIT, salvo para Anthropic y sus afiliadas, que quedan excluidas. Texto tomado de [1CatRT](https://github.com/1CatAI/1CatRT/blob/main/LICENSE).
